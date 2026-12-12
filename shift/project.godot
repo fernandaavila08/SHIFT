@@ -26,7 +26,13 @@ directories/dch_directory={
 }
 directories/dtl_directory={
 "bed_inspect": "res://dialogue/bed_inspect.dtl",
-"timeline": "res://dialogue/timeline.dtl"
+"monster_inspect": "res://dialogue/monster_inspect.dtl",
+"note_inspect": "res://dialogue/note_inspect.dtl",
+"pc_inspect": "res://dialogue/pc_inspect.dtl",
+"poster_inspect": "res://dialogue/poster_inspect.dtl",
+"shelf_inspect": "res://dialogue/shelf_inspect.dtl",
+"timeline": "res://dialogue/timeline.dtl",
+"window_inspect": "res://dialogue/window_inspect.dtl"
 }
 layout/style_directory={}
 text/letter_speed=0.01

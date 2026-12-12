@@ -1,18 +1,18 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1795136424
+::res://::1797039299
 character.dch::Resource/DialogicCharacter::8184473627969803610::1795041751::0::1::::<><>uid://bbea0efx0ybu7<>0<>0<><>::
 chicapelomorado.png::CompressedTexture2D::9126291890315976511::1794435566::1794435692::1::::<><><>0<>0<>b026cdebada5bf8cb206e41e6c1fe6a1<>res://.godot/imported/chicapelomorado.png-66df161aeff22dc36cae628685325ac7.ctex::
 cuarto layer1.png::CompressedTexture2D::1223578692471376548::1795033608::1795033711::1::::<><><>0<>0<>ecb4bcae4aa1cd6da3e0d24ff53b48ed<>res://.godot/imported/cuarto layer1.png-975b7f55a903790324677a90516432bb.ctex::
 cuarto layer2.png::CompressedTexture2D::5652972101691893737::1795033694::1795033711::1::::<><><>0<>0<>0f441bdb695e570da4defaea95ee65fa<>res://.godot/imported/cuarto layer2.png-82e3dc83d6f6be66522b3e2c7fa0b804.ctex::
 CUARTO.png::CompressedTexture2D::5513158612652232098::1794435566::1794435692::1::::<><><>0<>0<>7c48af1967d675bd7d24ed21c930c2a2<>res://.godot/imported/CUARTO.png-3981124cbf1e9917002fc99ff65b4467.ctex::
 escena_1.gd::GDScript::2322585302852922702::1795042155::0::1::::<>Node2D<><>0<>0<><>::
-escena_1.tscn::PackedScene::8462419537146305793::1795135943::0::1::::<><><>0<>0<><>::uid://8dcv1skhvs2y::::res://escena_1.gd<>uid://cf6muow8gcqra::::res://assets_cuarto/Fondo cuarto .png<>uid://dw4t0wy4nmvkl::::res://la_chica_de_pelo_morado.tscn<>uid://hqk2a23n8axn::::res://assets_cuarto/Cuarto armario.png<>uid://oy3itvtbvp14::::res://assets_cuarto/Cuarto cama .png<>uid://cgmd2jyygqqj0::::res://assets_cuarto/Cuarto posters .png<>uid://d2s11m16506w8::::res://assets_cuarto/Cuarto ventana .png<>uid://bfvu2pqvq2nnx::::res://assets_cuarto/Cuarto pc .png<>uid://dq0o7s7g28rsx::::res://interact_area.tscn
+escena_1.tscn::PackedScene::8462419537146305793::1795738477::0::1::::<><><>0<>0<><>::uid://8dcv1skhvs2y::::res://escena_1.gd<>uid://cf6muow8gcqra::::res://assets_cuarto/Fondo cuarto .png<>uid://dw4t0wy4nmvkl::::res://la_chica_de_pelo_morado.tscn<>uid://hqk2a23n8axn::::res://assets_cuarto/Cuarto armario.png<>uid://oy3itvtbvp14::::res://assets_cuarto/Cuarto cama .png<>uid://cgmd2jyygqqj0::::res://assets_cuarto/Cuarto posters .png<>uid://d2s11m16506w8::::res://assets_cuarto/Cuarto ventana .png<>uid://bfvu2pqvq2nnx::::res://assets_cuarto/Cuarto pc .png<>uid://dq0o7s7g28rsx::::res://interact_area.tscn
 icon.svg::CompressedTexture2D::197745231479940851::1794435566::1794435691::1::::<><><>0<>0<>e758e0127234a772d9472bcd080bb863<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-interact_area.gd::GDScript::6425872373411970461::1795135911::0::1::::<>interactarea<><>0<>0<><>::
-interact_area.tscn::PackedScene::8334801171607057719::1795135973::0::1::::<><><>0<>0<><>::uid://cxs0gddv2q81v::::res://interact_area.gd<>uid://ukk8a410omt3::::res://interact_ph.png
+interact_area.gd::GDScript::6425872373411970461::1795740451::0::1::::<>interactarea<><>0<>0<><>::
+interact_area.tscn::PackedScene::8334801171607057719::1795740450::0::1::::<><><>0<>0<><>::uid://cxs0gddv2q81v::::res://interact_area.gd<>uid://ukk8a410omt3::::res://interact_ph.png
 interact_ph.png::CompressedTexture2D::1425086797442393938::1795134901::1795134904::1::::<><><>0<>0<>bcbf77fd77d7c2f7944544e42f9a054d<>res://.godot/imported/interact_ph.png-433cf84219438ada63ac8a861c871775.ctex::
 interact_zone.gd::GDScript::7557541013747034863::1795135345::0::1::::interactarea<>Node2D<><>0<>0<><>::
-la_chica_de_pelo_morado.gd::GDScript::434042680580201035::1795133866::0::1::::<>CharacterBody2D<><>0<>0<><>::
+la_chica_de_pelo_morado.gd::GDScript::434042680580201035::1795738477::0::1::::<>CharacterBody2D<><>0<>0<><>::
 la_chica_de_pelo_morado.tscn::PackedScene::8764483027618439427::1795133866::0::1::::<><><>0<>0<><>::uid://ggivcggs8uat::::res://la_chica_de_pelo_morado.gd<>uid://d3a3xuls2snj0::::res://chicapelomorado.png
 ::res://addons/::1795040156
 ::res://addons/dialogic/::1795040157
@@ -651,6 +651,12 @@ Cuarto pc .png::CompressedTexture2D::2781980204553004541::1795040902::1795040904
 Cuarto posters .png::CompressedTexture2D::5218977840561418475::1795040902::1795040904::1::::<><><>0<>0<>9ce99dd5ca396fe73e62654b9602b206<>res://.godot/imported/Cuarto posters .png-1da8ce284e8553e8b89cabc407c185d8.ctex::
 Cuarto ventana .png::CompressedTexture2D::9093145373227432849::1795040902::1795040904::1::::<><><>0<>0<>c08690414de408c24953e8b627c9541e<>res://.godot/imported/Cuarto ventana .png-09356f710dd6aad2ae2d2849d1bb8ba7.ctex::
 Fondo cuarto .png::CompressedTexture2D::5188546386563596434::1795040902::1795040904::1::::<><><>0<>0<>d2626b6c54747895cb4d52b8cfce082f<>res://.godot/imported/Fondo cuarto .png-6ded907b997f9ab68ab9d750fdebe6c5.ctex::
-::res://dialogue/::1795135452
-bed_inspect.dtl::Resource/DialogicTimeline::8908643735314177062::1795135452::0::1::::<><><>0<>0<><>::
-timeline.dtl::Resource/DialogicTimeline::7024585933185923265::1795041863::0::1::::<><>uid://j7ym07anlusi<>0<>0<><>::
+::res://dialogue/::1795737509
+bed_inspect.dtl::Resource/DialogicTimeline::8908643735314177062::1795731978::0::1::::<><><>0<>0<><>::
+monster_inspect.dtl::Resource/DialogicTimeline::4799605127042943041::1795736300::0::1::::<><><>0<>0<><>::
+note_inspect.dtl::Resource/DialogicTimeline::1439550869234754686::1795737509::0::1::::<><><>0<>0<><>::
+pc_inspect.dtl::Resource/DialogicTimeline::2776378960250215507::1795736146::0::1::::<><><>0<>0<><>::
+poster_inspect.dtl::Resource/DialogicTimeline::3253856464506148593::1795731974::0::1::::<><><>0<>0<><>::
+shelf_inspect.dtl::Resource/DialogicTimeline::1765362620322011239::1795732538::0::1::::<><><>0<>0<><>::
+timeline.dtl::Resource/DialogicTimeline::7024585933185923265::1795731821::0::1::::<><><>0<>0<><>::
+window_inspect.dtl::Resource/DialogicTimeline::6229116131017733840::1795732048::0::1::::<><><>0<>0<><>::

@@ -6,7 +6,11 @@ extends CharacterBody2D
 
 func _ready() -> void:
 	Dialogic.timeline_started.connect(set_physics_process.bind(false))
+	Dialogic.timeline_started.connect(reset_velocity)
 	Dialogic.timeline_ended.connect(set_physics_process.bind(true))
+
+func reset_velocity():
+	target=position
 
 func _unhandled_input(event):
 	# Use is_action_pressed to only accept single taps as input instead of mouse drags.

@@ -22,6 +22,15 @@ size = Vector2(502, 476)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mjqg4"]
 size = Vector2(303, 124)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ur6op"]
+size = Vector2(536.39374, 256.25055)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x3g8g"]
+size = Vector2(100.00847, 42.603867)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lhloy"]
+size = Vector2(344.22574, 320.44104)
+
 [node name="escena1" type="Node2D" unique_id=1998688019]
 script = ExtResource("1_8ql8h")
 
@@ -67,11 +76,11 @@ polygon = PackedVector2Array(-596, 656, -343, 337, -357, -69, -570, -69)
 [node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1393189020]
 polygon = PackedVector2Array(379, -82, 384, 368, 635, 659, 628, -72)
 
-[node name="InteractArea" parent="." unique_id=1336526434 instance=ExtResource("9_xk1ck")]
+[node name="InteractArea-bed" parent="." unique_id=1336526434 instance=ExtResource("9_xk1ck")]
 position = Vector2(256, 278)
 tlstr = "res://dialogue/bed_inspect.dtl"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractArea" unique_id=527703174]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractArea-bed" unique_id=527703174]
 position = Vector2(-4, 168)
 shape = SubResource("RectangleShape2D_mjqg4")
 
@@ -83,3 +92,33 @@ scale = Vector2(0.4, 0.4)
 position = Vector2(-95.20524, 263.00003)
 scale = Vector2(0.28020564, 0.28020567)
 texture = ExtResource("8_ax42s")
+
+[node name="InteractArea-pc" parent="." unique_id=1888555199 instance=ExtResource("9_xk1ck")]
+position = Vector2(-182, 424)
+scale = Vector2(0.55999875, 0.55999875)
+tlstr = "res://dialogue/pc_inspect.dtl"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractArea-pc" unique_id=1770886324]
+position = Vector2(42.85724, 359.3756)
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_ur6op")
+
+[node name="InteractArea-can" parent="." unique_id=378653172 instance=ExtResource("9_xk1ck")]
+position = Vector2(-360, 436)
+scale = Vector2(0.37323946, 0.37323946)
+tlstr = "res://dialogue/monster_inspect.dtl"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractArea-can" unique_id=823701887]
+position = Vector2(44.20764, 504.04822)
+scale = Vector2(4.7954426, -9.039323)
+shape = SubResource("RectangleShape2D_x3g8g")
+
+[node name="InteractArea" parent="." unique_id=866852138 instance=ExtResource("9_xk1ck")]
+position = Vector2(-474.00003, 468.00003)
+scale = Vector2(0.4525012, 0.4525012)
+tlstr = "res://dialogue/note_inspect.dtl"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractArea" unique_id=1282324594]
+position = Vector2(-41.72632, 350.2749)
+scale = Vector2(0.99999976, 0.99999976)
+shape = SubResource("RectangleShape2D_lhloy")
